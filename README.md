@@ -1,0 +1,2 @@
+# 83d3f92ca9ff7d96-devops-infra-resource-scheduli
+Built for DevOps engineers and platform teams who are tired of switching between tabs and losing context.  Privacy-first: all processing stays local, no data sent to third-party servers. Under 1MB. Zero performance impact on browser speed.  ## What's Included  - Devops Infra Resource Scheduling And Booking — fully configured and ready to use - One-
